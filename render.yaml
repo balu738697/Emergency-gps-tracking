@@ -6,6 +6,8 @@ services:
     startCommand: gunicorn --worker-class eventlet -w 1 app:app
     autoDeploy: true
     envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
       - key: SECRET_KEY
         generateValue: true
       - key: ADMIN_EMAIL
